@@ -78,8 +78,8 @@ const [cartCount, setCartCount] = useState(0);
 
 | Component         | Change Description                                                              |
 | ----------------- | ------------------------------------------------------------------------------- |
-| `App.jsx`         | Lifted `count` and `cartCount` state; passed them as props to child components. |
-| `CounterDisplay`  | Reads `count` from props; no local state needed.                                |
-| `CounterControls` | Uses `count` and `setCount` from props to update counter.                       |
-| `ProductList`     | Uses `cartCount` and `setCartCount` from props; no local state.                 |
-| `CartSummary`     | Reads `cartCount` from props; no local state.                                   |
+| `App.jsx`         | Lifted `count` and `cartCount` state; passed them as `props` to child components. |
+| `CounterDisplay`  | Reads `count` from `props`; no local state needed.                                |
+| `CounterControls` | Uses `count` and `setCount` from `props` to update `counter`.                       |
+| `ProductList`     | Uses `cartCount` and `setCartCount` from `props`; no local state.                 |
+| `CartSummary`     | Reads `cartCount` from `props`; no local state.                                   |
