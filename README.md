@@ -12,7 +12,7 @@ The goal was to make sure that components which need the same state **share it v
 
 ### Problem
 
-Originally, the counter state was inside a single component. The counter was split into two components:
+Originally, the `counter` state was inside a single component. The `counter` was split into two components:
 
 - `CounterDisplay.jsx` – Displays the current count  
 - `CounterControls.jsx` – Contains + and − buttons to update the count  
@@ -50,9 +50,9 @@ const [count, setCount] = useState(0);
 ## BONUS Exercise 2: Shopping Cart
 
 ### Problem
-Initially, `ProductList` and `CartSummary` each had separate local state for cartCount.
+Initially, `ProductList` and `CartSummary` each had separate local state for `cartCount`.
 
-Clicking `Add to Cart` in `ProductList` did not update CartSummary.
+Clicking `Add to Cart` in `ProductList` did not update `CartSummary`.
 
 ### Solution / Changes
 1. Lifted `cartCount` state to App.jsx:
@@ -64,7 +64,7 @@ const [cartCount, setCartCount] = useState(0);
 <CartSummary cartCount={cartCount} />
 <ProductList cartCount={cartCount} setCartCount={setCartCount} />
 ```
-3. Updated ProductList to increment the shared state:
+3. Updated `ProductList` to increment the shared state:
 ```jsx
 <button onClick={() => setCartCount(cartCount + 1)}>
   Add to Cart
